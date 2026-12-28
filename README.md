@@ -62,3 +62,16 @@ Parametric tank capacitance sweep (`.step param Ctune 60f 100f 10f`), achieving 
 pip install -r requirements.txt
 python compare.py
 python plot_tuning.py
+```
+
+---
+
+## Modeling Scope & Limitations
+
+* **Transistor & Bias Models:** Schematic-level proof of concept using a Level-1 NMOS SPICE model with explicit parasitic capacitors and a linearized tail load (`15 mA || 500 Ω || 200 fF`) rather than a foundry PDK or full MOSFET current mirror.
+* **Tuning & Phase Noise:** Frequency tunability is evaluated via parametric capacitance sweeps rather than a physical accumulation-mode MOS varactor model. Phase noise is evaluated analytically rather than via Periodic Steady-State (PSS/PNOISE) simulation.
+
+---
+
+## Reference
+* C. Lam and B. Razavi, *"A 2.6-GHz/5.2-GHz Frequency Synthesizer in 0.4-µm CMOS Technology,"* IEEE Journal of Solid-State Circuits, vol. 35, no. 5, pp. 788–794, May 2000.
