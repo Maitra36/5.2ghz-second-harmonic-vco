@@ -1,0 +1,8 @@
+*.raw
+*.log
+*.fft
+*.net
+*.plt
+*.op.raw
+__pycache__/
+.vscode/
